@@ -1,0 +1,125 @@
+/* sm */
+@media (min-width: 576px) { 
+    :root{
+        font-size: 14px;
+    }
+    section {
+        padding-block: 60px;
+    }
+    h1{
+        font-size: 45px;
+    }
+    .hero-p{font-size: 15px;
+    }
+    .img-height {
+    height:300px;
+    }
+    .heading-title h2::before,
+    .heading-title h2::after {
+        width: 60px;
+    }
+    .heading-title h2::before {
+        left:-65px;
+    }
+    .heading-title h2::after{
+        right:-65px;
+    }
+    .heading-title h2 {
+        font-size: 13px;
+    }
+    .heading-title p {
+        font-size: 34px;
+    }
+    .sub {
+        font-size: 19px;
+    }
+ }
+
+/* md */
+@media (min-width: 768px) { 
+    :root{
+        font-size: 15px;
+    }
+    section {
+        padding-block: 96px;
+    }
+    h1{
+        font-size: 48px;
+    }
+    
+    .hero-p{
+    font-size: 16px;
+    }
+    .btn-bg-green ,.btn-bg-black {
+        font-size: 16px;
+        padding: 16px 32px 16px 32px;
+    }
+    .img-height {
+    height:384px;
+    }
+    .heading-title h2::before,
+    .heading-title h2::after {
+        width: 64px;
+    }
+    .heading-title h2::before {
+        left:-69px;
+    }
+    .heading-title h2::after{
+        right:-69px;
+    }
+    .heading-title h2 {
+        font-size: 16px;
+    }
+    .heading-title p {
+        font-size: 48px;
+    }
+    .what-we-do .heading-title p {
+    font-size: 36px;
+   }
+   .sub {
+        font-size: 20px;
+    }
+    .team-card .inner-team{
+        height: 320px;
+        
+    }
+    .team-card .inner-team img {
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+    }
+ }
+
+/* lg */
+@media (min-width: 992px) { 
+    :root {
+        font-size: 16px;
+    }
+    .nav-link{
+        padding-block: 0;
+    }
+    .navbar-nav {
+        border: none;
+    }
+   
+   h1 {
+    font-size: 60px;
+   }
+   
+    
+    
+ }
+
+/* xl */
+@media (min-width: 1200px) { 
+    :root{
+        font-size: 16px;
+    }
+    
+    
+}
+
+/* xxl */
+@media (min-width: 1400px) {
+    
+}
